@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-01T07:07:03.221230+00:00",
+  "updated_at": "2026-12-01T09:53:45.205498+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -63,6 +63,46 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
+      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
+      "date": "2026-12-01",
+      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
+      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Johnson & Johnson Receives FDA Approval for Atrial Fibrillation Treatment Platform",
+      "date": "2026-12-01",
+      "url": "https://hlth.com/insights/news/johnson-and-johnson-receives-fda-approval-for-atrial-fibrillation-treatment-platform",
+      "summary": "Johnson & Johnson has received FDA approval for its VARIPULSE Pro Platform, expanding its cardiovascular technology portfolio for treating atrial fibrillatio...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "NIHR Awards £39M to Expand NHS Clinical Trial Capacity Across England",
+      "date": "2026-12-01",
+      "url": "https://hlth.com/insights/news/nihr-awards-39m-to-expand-nhs-clinical-trial-capacity-across-england",
+      "summary": "The National Institute for Health and Care Research (NIHR) has awarded more than £39 million in capital funding to strengthen commercial clinical research ac...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
+      "date": "2026-11-30",
+      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
+      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
+      "domains": [
+        "Remote Monitoring"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
       "title": "UNSW Partners With ANDHealth to Accelerate Digital Health Innovation and Commercialization",
       "date": "2026-11-30",
       "url": "https://hlth.com/insights/news/unsw-partners-with-andhealth-to-accelerate-digital-health-innovation-and-commercialization",
@@ -79,16 +119,6 @@
       "summary": "Ant Group has launched LingSante, a new suite of medical AI models designed to support clinical reasoning, personalized health assessments and digital health...",
       "domains": [
         "Clinical Decision Support"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
-      "date": "2026-11-30",
-      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
-      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
-      "domains": [
-        "Remote Monitoring"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -240,36 +270,6 @@
       "domains": [
         "Patient Access and Engagement",
         "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Tennr and OpenAI Partner to Test AI Agents for Prior Authorization Automation",
-      "date": "2026-11-20",
-      "url": "https://hlth.com/insights/news/tennr-and-openai-partner-to-test-ai-agents-for-prior-authorization-automation",
-      "summary": "Tennr has partnered with OpenAI to test AI agents capable of completing prior authorization tasks, aiming to reduce administrative workloads and accelerate p...",
-      "domains": [
-        "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Cigna Group Foundation Commits $31.5M to Expand Community Health Programs Across 10 States",
-      "date": "2026-11-20",
-      "url": "https://hlth.com/insights/news/cigna-group-foundation-commits-31-5m-to-expand-community-health-programs-across-10-states",
-      "summary": "The Cigna Group Foundation has announced $31.5 million in grant funding over the next three years to support nonprofit organizations addressing critical comm...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Banner Health Invests in Layer Health to Expand AI-Powered Clinical Registries",
-      "date": "2026-11-20",
-      "url": "https://hlth.com/insights/news/banner-health-invests-in-layer-health-to-expand-ai-powered-clinical-registries",
-      "summary": "Banner Health has made a strategic investment in Layer Health and entered a multi-year partnership to deploy the company's AI-powered clinical registry techn...",
-      "domains": [
-        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
