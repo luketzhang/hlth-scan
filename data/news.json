@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-02T09:27:33.741325+00:00",
+  "updated_at": "2026-12-02T11:46:32.467361+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -53,20 +53,40 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "The Hidden Cost of Getting Healthcare Claims and Payments Wrong",
-      "date": "2026-12-01",
-      "url": "https://hlth.com/insights/articles/the-hidden-cost-of-getting-healthcare-claims-and-payments-wrong",
-      "summary": "When healthcare leaders talk about affordability, the conversation usually lands on a familiar list: the price of services, prescription drug costs, premiums...",
+      "title": "Chemistry Launches $500M Second Venture Fund Targeting AI and Biology",
+      "date": "2026-12-02",
+      "url": "https://hlth.com/insights/news/chemistry-launches-500m-second-venture-fund-targeting-ai-and-biology",
+      "summary": "Venture capital firm Chemistry has announced the launch of its $500 million second fund, targeting early-stage companies across applied intelligence, physica...",
       "domains": [
         "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
+      "title": "Carrot Launches Evidence-Graded AI Agent for Pregnancy and Postpartum Care",
+      "date": "2026-12-02",
+      "url": "https://hlth.com/insights/news/carrot-launches-evidence-graded-ai-agent-for-pregnancy-and-postpartum-care",
+      "summary": "Carrot, a fertility and family care platform, has launched Good Answers, a conversational AI agent designed to provide evidence-based guidance on women’s hea...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
+      "date": "2026-12-02",
+      "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging",
+      "summary": "GE HealthCare has announced plans to expand its strategic collaboration with DeepHealth, a subsidiary of RadNet, to explore on-device AI capabilities for X-r...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "The Hidden Cost of Getting Healthcare Claims and Payments Wrong",
       "date": "2026-12-01",
-      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
-      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
+      "url": "https://hlth.com/insights/articles/the-hidden-cost-of-getting-healthcare-claims-and-payments-wrong",
+      "summary": "When healthcare leaders talk about affordability, the conversation usually lands on a familiar list: the price of services, prescription drug costs, premiums...",
       "domains": [
         "Uncategorized"
       ],
@@ -93,12 +113,12 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
-      "date": "2026-11-30",
-      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
-      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
+      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
+      "date": "2026-12-01",
+      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
+      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
       "domains": [
-        "Remote Monitoring"
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -119,6 +139,16 @@
       "summary": "Ant Group has launched LingSante, a new suite of medical AI models designed to support clinical reasoning, personalized health assessments and digital health...",
       "domains": [
         "Clinical Decision Support"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
+      "date": "2026-11-30",
+      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
+      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
+      "domains": [
+        "Remote Monitoring"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -239,37 +269,6 @@
       "summary": "DocGo has signed a definitive agreement to sell the cardiac implantable electronic device (CIED) monitoring business of its majority-owned subsidiary, Cardia...",
       "domains": [
         "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Philips Launches Cloud-Based Imaging Platform to Integrate AI and Advanced Visualization",
-      "date": "2026-11-23",
-      "url": "https://hlth.com/insights/news/philips-launches-cloud-based-imaging-platform-to-integrate-ai-and-advanced-visualization",
-      "summary": "Philips has launched Advanced Image Insights on HealthSuite, a cloud-based imaging platform designed to integrate advanced visualization tools and AI-powered...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Aetna Launches Maternal Care Program to Support Mothers and Babies From Pregnancy Through Infancy",
-      "date": "2026-11-23",
-      "url": "https://hlth.com/insights/news/aetna-launches-maternal-care-program-to-support-mothers-and-babies-from-pregnancy-through-infancy",
-      "summary": "Aetna has introduced Aetna For You and Baby, a new maternal health program designed to provide coordinated care for pregnant women, new mothers and infants. ...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "DiMe Launches Framework to Guide AI Investment in Healthcare Navigation",
-      "date": "2026-11-23",
-      "url": "https://hlth.com/insights/news/dime-launches-framework-to-guide-ai-investment-in-healthcare-navigation",
-      "summary": "The Digital Medicine Society (DiMe) has released an open-access framework designed to help healthcare organizations evaluate AI investments in patient naviga...",
-      "domains": [
-        "Patient Access and Engagement",
-        "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
