@@ -1,12 +1,22 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-02T18:01:06.471749+00:00",
+  "updated_at": "2026-12-02T20:05:42.188915+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
       "date": "2027-03-17",
       "url": "https://hlth.com/events/vive/register/",
       "summary": "Learn about the Register at the 2027 ViVE Event in Nashville, TN occurring March 14-17. Learn more today!",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Cyber and Data Breach Response for Healthcare and Life Sciences Organizations",
+      "date": "2026-12-14",
+      "url": "https://hlth.com/webinars/cyber-and-data-breach-response-for-healthcare-and-life-sciences-organizations",
+      "summary": "Healthcare and life sciences organizations remain frequent targets of cyberattacks, and data breaches now routinely lead to regulatory investigations and cla...",
       "domains": [
         "Uncategorized"
       ],
@@ -43,12 +53,12 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Protecting the Bedside: Building Cyber Resilience for Connected Medical Devices",
-      "date": "2026-12-03",
-      "url": "https://hlth.com/webinars/protecting-the-bedside-building-cyber-resilience-for-connected-medical-devices",
-      "summary": "Patient monitors and other connected medical devices have become inseparable from hospital care and from the technology environment supporting it. Their conn...",
+      "title": "R1 Takes Aim at Healthcare’s Fragmented Revenue Cycle with Six Connected Phare OS Modules",
+      "date": "2026-12-02",
+      "url": "https://hlth.com/insights/articles/r1-takes-aim-at-healthcare-s-fragmented-revenue-cycle-with-six-connected-phare-os-modules",
+      "summary": "New Phare Denials module joins Phare OS, giving health systems a pathway from point solutions to a connected revenue operating system spanning pre- and post-...",
       "domains": [
-        "Uncategorized"
+        "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -77,16 +87,6 @@
       "date": "2026-12-02",
       "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging",
       "summary": "GE HealthCare has announced plans to expand its strategic collaboration with DeepHealth, a subsidiary of RadNet, to explore on-device AI capabilities for X-r...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "The Hidden Cost of Getting Healthcare Claims and Payments Wrong",
-      "date": "2026-12-01",
-      "url": "https://hlth.com/insights/articles/the-hidden-cost-of-getting-healthcare-claims-and-payments-wrong",
-      "summary": "When healthcare leaders talk about affordability, the conversation usually lands on a familiar list: the price of services, prescription drug costs, premiums...",
       "domains": [
         "Uncategorized"
       ],
