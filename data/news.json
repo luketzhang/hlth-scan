@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-03T21:33:47.624241+00:00",
+  "updated_at": "2026-12-04T10:50:18.034943+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -53,20 +53,40 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "AI Agents Will Move Healthcare from Scarcity to Abundance",
-      "date": "2026-12-03",
-      "url": "https://hlth.com/insights/articles/ai-agents-will-move-healthcare-from-scarcity-to-abundance",
-      "summary": "Healthcare has always run on scarcity. Today, that scarcity is a crisis. The U.S. is projected to be short more than 140,000 physicians and more than 100,000...",
+      "title": "What is workflow intelligence in digital health tech?",
+      "date": "2026-12-04",
+      "url": "https://hlth.com/insights/articles/what-is-workflow-intelligence-in-digital-health-tech",
+      "summary": "As AI makes it easier to build digital health solutions, earning the trust of the clinicians, product teams, and patients who use them is only getting harder...",
       "domains": [
-        "Uncategorized"
+        "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Gilead Expands Genesis Molecular AI Pact With Up to $1.3B in Milestones",
-      "date": "2026-12-03",
-      "url": "https://hlth.com/insights/news/gilead-expands-genesis-molecular-ai-pact-with-up-to-1-3b-in-milestones",
-      "summary": "Gilead Sciences and Genesis Molecular AI have agreed to broaden a drug discovery partnership that began in September 2024, adding two targets and bringing th...",
+      "title": "BioIntelliSense Gains FDA Clearance for BioButton Pro Wearable",
+      "date": "2026-12-04",
+      "url": "https://hlth.com/insights/news/biointellisense-gains-fda-clearance-for-biobutton-pro-wearable",
+      "summary": "BioIntelliSense has obtained 510(k) clearance from the U.S. Food and Drug Administration (FDA) for the BioButton Pro System, a wearable designed for continuo...",
+      "domains": [
+        "Remote Monitoring"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Zocdoc Brings Real-Time Appointment Booking to Meta’s Muse AI Agent",
+      "date": "2026-12-04",
+      "url": "https://hlth.com/insights/news/zocdoc-brings-real-time-appointment-booking-to-meta-s-muse-ai-agent",
+      "summary": "Zocdoc has announced an integration with Muse, the AI agent from Meta, that allows users to arrange medical appointments through conversation. A person can d...",
+      "domains": [
+        "Patient Access and Engagement"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Antidote Health Raises $200M at $1.2B Valuation for AI-Native Insurance",
+      "date": "2026-12-04",
+      "url": "https://hlth.com/insights/news/antidote-health-raises-200m-at-1-2b-valuation-for-ai-native-insurance",
+      "summary": "Antidote Health, a New York-based health insurance company built around artificial intelligence, has raised $200 million through a combination of Series B eq...",
       "domains": [
         "Uncategorized"
       ],
@@ -93,10 +113,10 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
-      "date": "2026-12-02",
-      "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging",
-      "summary": "GE HealthCare has announced plans to expand its strategic collaboration with DeepHealth, a subsidiary of RadNet, to explore on-device AI capabilities for X-r...",
+      "title": "Gilead Expands Genesis Molecular AI Pact With Up to $1.3B in Milestones",
+      "date": "2026-12-03",
+      "url": "https://hlth.com/insights/news/gilead-expands-genesis-molecular-ai-pact-with-up-to-1-3b-in-milestones",
+      "summary": "Gilead Sciences and Genesis Molecular AI have agreed to broaden a drug discovery partnership that began in September 2024, adding two targets and bringing th...",
       "domains": [
         "Uncategorized"
       ],
@@ -123,10 +143,10 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
-      "date": "2026-12-01",
-      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
-      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
+      "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
+      "date": "2026-12-02",
+      "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging",
+      "summary": "GE HealthCare has announced plans to expand its strategic collaboration with DeepHealth, a subsidiary of RadNet, to explore on-device AI capabilities for X-r...",
       "domains": [
         "Uncategorized"
       ],
@@ -153,12 +173,12 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
-      "date": "2026-11-30",
-      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
-      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
+      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
+      "date": "2026-12-01",
+      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
+      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
       "domains": [
-        "Remote Monitoring"
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -179,6 +199,16 @@
       "summary": "Ant Group has launched LingSante, a new suite of medical AI models designed to support clinical reasoning, personalized health assessments and digital health...",
       "domains": [
         "Clinical Decision Support"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
+      "date": "2026-11-30",
+      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
+      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
+      "domains": [
+        "Remote Monitoring"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -239,36 +269,6 @@
       "summary": "Sanofi has announced a definitive agreement to acquire U.S.-based biopharmaceutical company Insmed for approximately $41 billion in cash, strengthening its p...",
       "domains": [
         "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Leash Biosciences Raises $11M to Advance AI-Powered Drug Discovery",
-      "date": "2026-11-25",
-      "url": "https://hlth.com/insights/news/leash-biosciences-raises-11m-to-advance-ai-powered-drug-discovery",
-      "summary": "Leash Biosciences has raised $11 million in seed funding to expand its AI-driven drug discovery platform, which combines automated laboratory experiments wit...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "NHS Launches World's Largest AI-Assisted Breast Cancer Screening Trial",
-      "date": "2026-11-25",
-      "url": "https://hlth.com/insights/news/nhs-launches-world-s-largest-ai-assisted-breast-cancer-screening-trial",
-      "summary": "The UK's National Health Service (NHS) has begun recruiting participants for EDITH, described as the world's largest trial of AI-assisted breast cancer scree...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "MHRA and NICE Launch Regulatory Sandbox for AI-Powered Mental Health Technologies",
-      "date": "2026-11-25",
-      "url": "https://hlth.com/insights/news/mhra-and-nice-launch-regulatory-sandbox-for-ai-powered-mental-health-technologies",
-      "summary": "The UK's Medicines and Healthcare products Regulatory Agency (MHRA) and National Institute for Health and Care Excellence (NICE) have launched a regulatory s...",
-      "domains": [
-        "Behavioral Health & Digital Therapeutics"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
