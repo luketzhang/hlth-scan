@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-07T04:39:06.939422+00:00",
+  "updated_at": "2026-12-07T16:21:08.095942+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -53,22 +53,52 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "What is workflow intelligence in digital health tech?",
-      "date": "2026-12-04",
-      "url": "https://hlth.com/insights/articles/what-is-workflow-intelligence-in-digital-health-tech",
-      "summary": "As AI makes it easier to build digital health solutions, earning the trust of the clinicians, product teams, and patients who use them is only getting harder...",
+      "title": "Closing the Gap to 5 Stars: How Plans and Pharmacies Can Move Faster Together",
+      "date": "2026-12-07",
+      "url": "https://hlth.com/insights/reports/closing-the-gap-to-5-stars-how-plans-and-pharmacies-can-move-faster-together",
+      "summary": "HLTH is the leading community for Global Health Innovation, connecting the healthcare ecosystem through global events, inspirational content, and impact-driv...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
+      "date": "2026-12-07",
+      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
+      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
+      "domains": [
+        "Virtual & Hybrid Care Delivery"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Flo Health Acquires Elektra Health to Expand Women's Telemedicine Services",
+      "date": "2026-12-07",
+      "url": "https://hlth.com/insights/news/flo-health-acquires-elektra-health-to-expand-women-s-telemedicine-services",
+      "summary": "Flo Health has acquired Elektra Health, a virtual menopause care provider, marking its expansion from digital reproductive health tracking into telemedicine....",
+      "domains": [
+        "Virtual & Hybrid Care Delivery"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Humana and Ochsner Health Partner to Pilot Streamlined Prior Authorization",
+      "date": "2026-12-07",
+      "url": "https://hlth.com/insights/news/humana-and-ochsner-health-partner-to-pilot-streamlined-prior-authorization",
+      "summary": "Humana has partnered with Ochsner Health to launch a pilot program designed to simplify prior authorization through greater automation. The initiative will l...",
       "domains": [
         "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "BioIntelliSense Gains FDA Clearance for BioButton Pro Wearable",
+      "title": "Antidote Health Raises $200M at $1.2B Valuation for AI-Native Insurance",
       "date": "2026-12-04",
-      "url": "https://hlth.com/insights/news/biointellisense-gains-fda-clearance-for-biobutton-pro-wearable",
-      "summary": "BioIntelliSense has obtained 510(k) clearance from the U.S. Food and Drug Administration (FDA) for the BioButton Pro System, a wearable designed for continuo...",
+      "url": "https://hlth.com/insights/news/antidote-health-raises-200m-at-1-2b-valuation-for-ai-native-insurance",
+      "summary": "Antidote Health, a New York-based health insurance company built around artificial intelligence, has raised $200 million through a combination of Series B eq...",
       "domains": [
-        "Remote Monitoring"
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -83,10 +113,20 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Antidote Health Raises $200M at $1.2B Valuation for AI-Native Insurance",
+      "title": "BioIntelliSense Gains FDA Clearance for BioButton Pro Wearable",
       "date": "2026-12-04",
-      "url": "https://hlth.com/insights/news/antidote-health-raises-200m-at-1-2b-valuation-for-ai-native-insurance",
-      "summary": "Antidote Health, a New York-based health insurance company built around artificial intelligence, has raised $200 million through a combination of Series B eq...",
+      "url": "https://hlth.com/insights/news/biointellisense-gains-fda-clearance-for-biobutton-pro-wearable",
+      "summary": "BioIntelliSense has obtained 510(k) clearance from the U.S. Food and Drug Administration (FDA) for the BioButton Pro System, a wearable designed for continuo...",
+      "domains": [
+        "Remote Monitoring"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Gilead Expands Genesis Molecular AI Pact With Up to $1.3B in Milestones",
+      "date": "2026-12-03",
+      "url": "https://hlth.com/insights/news/gilead-expands-genesis-molecular-ai-pact-with-up-to-1-3b-in-milestones",
+      "summary": "Gilead Sciences and Genesis Molecular AI have agreed to broaden a drug discovery partnership that began in September 2024, adding two targets and bringing th...",
       "domains": [
         "Uncategorized"
       ],
@@ -113,10 +153,10 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Gilead Expands Genesis Molecular AI Pact With Up to $1.3B in Milestones",
-      "date": "2026-12-03",
-      "url": "https://hlth.com/insights/news/gilead-expands-genesis-molecular-ai-pact-with-up-to-1-3b-in-milestones",
-      "summary": "Gilead Sciences and Genesis Molecular AI have agreed to broaden a drug discovery partnership that began in September 2024, adding two targets and bringing th...",
+      "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
+      "date": "2026-12-02",
+      "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging",
+      "summary": "GE HealthCare has announced plans to expand its strategic collaboration with DeepHealth, a subsidiary of RadNet, to explore on-device AI capabilities for X-r...",
       "domains": [
         "Uncategorized"
       ],
@@ -143,10 +183,10 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
-      "date": "2026-12-02",
-      "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging",
-      "summary": "GE HealthCare has announced plans to expand its strategic collaboration with DeepHealth, a subsidiary of RadNet, to explore on-device AI capabilities for X-r...",
+      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
+      "date": "2026-12-01",
+      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
+      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
       "domains": [
         "Uncategorized"
       ],
@@ -173,12 +213,12 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
-      "date": "2026-12-01",
-      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
-      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
+      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
+      "date": "2026-11-30",
+      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
+      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
       "domains": [
-        "Uncategorized"
+        "Remote Monitoring"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -199,16 +239,6 @@
       "summary": "Ant Group has launched LingSante, a new suite of medical AI models designed to support clinical reasoning, personalized health assessments and digital health...",
       "domains": [
         "Clinical Decision Support"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
-      "date": "2026-11-30",
-      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
-      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
-      "domains": [
-        "Remote Monitoring"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -237,36 +267,6 @@
       "date": "2026-11-27",
       "url": "https://hlth.com/insights/news/athenainstitute-report-highlights-growing-chronic-disease-burden-and-primary-care-challenges-in-rural-america",
       "summary": "A new report from athenaInstitute, athenahealth's research initiative, reveals that rural Americans face significantly higher rates of chronic disease than p...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "DeepHealth Receives FDA Clearance for AI Tool Predicting Five-Year Breast Cancer Risk",
-      "date": "2026-11-26",
-      "url": "https://hlth.com/insights/news/deephealth-receives-fda-clearance-for-ai-tool-predicting-five-year-breast-cancer-risk",
-      "summary": "DeepHealth, a subsidiary of RadNet, has received FDA 510(k) clearance for Mammo Risk, an AI-powered tool that estimates a woman's risk of developing breast c...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "WebMD Ignite Partners With OpenAI to Bring ChatGPT Advertising to Health Systems",
-      "date": "2026-11-26",
-      "url": "https://hlth.com/insights/news/webmd-ignite-partners-with-openai-to-bring-chatgpt-advertising-to-health-systems",
-      "summary": "WebMD Ignite has announced a collaboration with OpenAI to introduce advertising opportunities within ChatGPT for eligible healthcare organizations. The offer...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Sanofi to Acquire Insmed for $41B to Expand Respiratory Disease Portfolio",
-      "date": "2026-11-26",
-      "url": "https://hlth.com/insights/news/sanofi-to-acquire-insmed-for-41b-to-expand-respiratory-disease-portfolio",
-      "summary": "Sanofi has announced a definitive agreement to acquire U.S.-based biopharmaceutical company Insmed for approximately $41 billion in cash, strengthening its p...",
       "domains": [
         "Uncategorized"
       ],
