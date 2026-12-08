@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-08T05:18:54.702461+00:00",
+  "updated_at": "2026-12-08T17:00:30.864101+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -66,19 +66,39 @@
       "title": "Overheard at HLTH US: what healthcare says once the microphones are off",
       "date": "2026-12-08",
       "url": "https://hlth.com/insights/articles/overheard-at-hlth-us-what-healthcare-says-once-the-microphones-are-off",
-      "summary": "Las Vegas is an odd place to go looking for candour. The main stage runs on optimism and lanyards, and the exhibit hall runs on free coffee. “So good to see ...",
+      "summary": "HLTH is loud by design. The main stage sets the agenda, and the show floor is where deals start. Some of the most candid conversations of the week happened i...",
       "domains": [
         "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
-      "date": "2026-12-07",
-      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
-      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
+      "title": "NHG Polyclinics Tests AI-Powered App to Support Skin Cancer Detection",
+      "date": "2026-12-08",
+      "url": "https://hlth.com/insights/news/nhg-polyclinics-tests-ai-powered-app-to-support-skin-cancer-detection",
+      "summary": "Singapore's National Skin Centre (NSC), part of NHG Health, is evaluating a smartphone-based AI application designed to help primary care physicians identify...",
       "domains": [
-        "Virtual & Hybrid Care Delivery"
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Talkspace Launches Tee for Enterprise to Expand Clinician-Supervised AI Mental Health Support",
+      "date": "2026-12-08",
+      "url": "https://hlth.com/insights/news/talkspace-launches-tee-for-enterprise-to-expand-clinician-supervised-ai-mental-health-support",
+      "summary": "Talkspace has introduced Tee for Enterprise, expanding its AI-powered mental health guide to employers, employee assistance programs, government agencies and...",
+      "domains": [
+        "Behavioral Health & Digital Therapeutics"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "La Trobe University Tests AI-Powered Technology to Improve Rural Wound Care",
+      "date": "2026-12-08",
+      "url": "https://hlth.com/insights/news/la-trobe-university-tests-ai-powered-technology-to-improve-rural-wound-care",
+      "summary": "La Trobe University researchers are evaluating an AI-powered wound assessment platform across two rural healthcare services in Victoria, Australia. Early fin...",
+      "domains": [
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -87,6 +107,16 @@
       "date": "2026-12-07",
       "url": "https://hlth.com/insights/news/flo-health-acquires-elektra-health-to-expand-women-s-telemedicine-services",
       "summary": "Flo Health has acquired Elektra Health, a virtual menopause care provider, marking its expansion from digital reproductive health tracking into telemedicine....",
+      "domains": [
+        "Virtual & Hybrid Care Delivery"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
+      "date": "2026-12-07",
+      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
+      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
       "domains": [
         "Virtual & Hybrid Care Delivery"
       ],
@@ -249,36 +279,6 @@
       "summary": "Ant Group has launched LingSante, a new suite of medical AI models designed to support clinical reasoning, personalized health assessments and digital health...",
       "domains": [
         "Clinical Decision Support"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Neuralink Receives FDA Approval to Launch Pivotal Brain Implant Trial for ALS Patients",
-      "date": "2026-11-27",
-      "url": "https://hlth.com/insights/news/neuralink-receives-fda-approval-to-launch-pivotal-brain-implant-trial-for-als-patients",
-      "summary": "Neuralink has received authorization from the U.S. Food and Drug Administration (FDA) to launch LINK, its first pivotal clinical trial evaluating an implanta...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Waystar Expands Google Cloud Partnership to Bring AI-Powered Revenue Cycle Management to Healthcare",
-      "date": "2026-11-27",
-      "url": "https://hlth.com/insights/news/waystar-expands-google-cloud-partnership-to-bring-ai-powered-revenue-cycle-management-to-healthcare",
-      "summary": "Waystar has announced an expansion of its partnership with Google Cloud to integrate its AltitudeAI revenue cycle management capabilities into Gemini for Hea...",
-      "domains": [
-        "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "athenaInstitute Report Highlights Growing Chronic Disease Burden and Primary Care Challenges in Rural America",
-      "date": "2026-11-27",
-      "url": "https://hlth.com/insights/news/athenainstitute-report-highlights-growing-chronic-disease-burden-and-primary-care-challenges-in-rural-america",
-      "summary": "A new report from athenaInstitute, athenahealth's research initiative, reveals that rural Americans face significantly higher rates of chronic disease than p...",
-      "domains": [
-        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
