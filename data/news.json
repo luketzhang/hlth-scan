@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-07T16:21:08.095942+00:00",
+  "updated_at": "2026-12-08T05:18:54.702461+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -43,6 +43,16 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
+      "title": "The Future of Enterprise Imaging: A New Era of Access and Scale",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/member-events/the-future-of-enterprise-imaging-connecting-people-data-and-care",
+      "summary": "This dinner is brought to you by AGFA Healthcare and AWS. Enterprise Imaging is at an inflection point. Growing volumes of imaging data, increasingly distrib...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
       "title": "Is your AI built for the complexity of healthcare?",
       "date": "2026-12-09",
       "url": "https://hlth.com/member-events/is-your-ai-built-for-the-complexity-of-healthcare",
@@ -53,10 +63,10 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Closing the Gap to 5 Stars: How Plans and Pharmacies Can Move Faster Together",
-      "date": "2026-12-07",
-      "url": "https://hlth.com/insights/reports/closing-the-gap-to-5-stars-how-plans-and-pharmacies-can-move-faster-together",
-      "summary": "HLTH is the leading community for Global Health Innovation, connecting the healthcare ecosystem through global events, inspirational content, and impact-driv...",
+      "title": "Overheard at HLTH US: what healthcare says once the microphones are off",
+      "date": "2026-12-08",
+      "url": "https://hlth.com/insights/articles/overheard-at-hlth-us-what-healthcare-says-once-the-microphones-are-off",
+      "summary": "Las Vegas is an odd place to go looking for candour. The main stage runs on optimism and lanyards, and the exhibit hall runs on free coffee. “So good to see ...",
       "domains": [
         "Uncategorized"
       ],
