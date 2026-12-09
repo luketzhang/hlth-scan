@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-09T02:37:45.707540+00:00",
+  "updated_at": "2026-12-09T15:31:36.096275+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -63,10 +63,50 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "How Payer Intelligence Can Help Shift from Cure to Prevention of Denials",
+      "title": "Turning Patient Engagement into Brand, Business and Patient Outcomes",
       "date": "2026-12-09",
-      "url": "https://hlth.com/insights/articles/how-payer-intelligence-can-help-shift-from-cure-to-prevention-of-denials",
-      "summary": "By the time a claim is denied, the case is often weeks or months old and the root cause can be very hard to unravel. A payer policy changed, an authorization...",
+      "url": "https://hlth.com/insights/reports/turning-patient-engagement-into-brand-business-and-patient-outcomes",
+      "summary": "HLTH is the leading community for Global Health Innovation, connecting the healthcare ecosystem through global events, inspirational content, and impact-driv...",
+      "domains": [
+        "Patient Access and Engagement"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "ONC Data Brief: 76% of U.S. Hospitals Engage in All Four Interoperability Domains",
+      "date": "2026-12-09",
+      "url": "https://hlth.com/insights/news/onc-data-brief-76-of-u-s-hospitals-engage-in-all-four-interoperability-domains",
+      "summary": "The Office of the National Coordinator for Health IT (ONC) has published Data Brief No. 88, which examines how non-federal acute care hospitals exchange elec...",
+      "domains": [
+        "Care Operations and Coordination"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Opmed Raises $30M Series B for Agentic AI in Hospital Operations",
+      "date": "2026-12-09",
+      "url": "https://hlth.com/insights/news/opmed-raises-30m-series-b-for-agentic-ai-in-hospital-operations",
+      "summary": "Opmed, a Boston company that develops an agentic operating platform for hospitals, has raised $30 million in a Series B round led by Viola Growth. Grove Vent...",
+      "domains": [
+        "Care Operations and Coordination"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Gilead Sciences to Apply Chai Discovery AI Across Early Research",
+      "date": "2026-12-09",
+      "url": "https://hlth.com/insights/news/gilead-sciences-to-apply-chai-discovery-ai-across-early-research",
+      "summary": "Chai Discovery, a San Francisco company that builds computer-aided design software for molecules, has agreed a partnership with Gilead Sciences. Gilead will ...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "La Trobe University Tests AI-Powered Technology to Improve Rural Wound Care",
+      "date": "2026-12-08",
+      "url": "https://hlth.com/insights/news/la-trobe-university-tests-ai-powered-technology-to-improve-rural-wound-care",
+      "summary": "La Trobe University researchers are evaluating an AI-powered wound assessment platform across two rural healthcare services in Victoria, Australia. Early fin...",
       "domains": [
         "Uncategorized"
       ],
@@ -93,12 +133,12 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "La Trobe University Tests AI-Powered Technology to Improve Rural Wound Care",
-      "date": "2026-12-08",
-      "url": "https://hlth.com/insights/news/la-trobe-university-tests-ai-powered-technology-to-improve-rural-wound-care",
-      "summary": "La Trobe University researchers are evaluating an AI-powered wound assessment platform across two rural healthcare services in Victoria, Australia. Early fin...",
+      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
+      "date": "2026-12-07",
+      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
+      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
       "domains": [
-        "Uncategorized"
+        "Virtual & Hybrid Care Delivery"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -107,16 +147,6 @@
       "date": "2026-12-07",
       "url": "https://hlth.com/insights/news/flo-health-acquires-elektra-health-to-expand-women-s-telemedicine-services",
       "summary": "Flo Health has acquired Elektra Health, a virtual menopause care provider, marking its expansion from digital reproductive health tracking into telemedicine....",
-      "domains": [
-        "Virtual & Hybrid Care Delivery"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
-      "date": "2026-12-07",
-      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
-      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
       "domains": [
         "Virtual & Hybrid Care Delivery"
       ],
@@ -249,36 +279,6 @@
       "summary": "Johnson & Johnson has received FDA approval for its VARIPULSE Pro Platform, expanding its cardiovascular technology portfolio for treating atrial fibrillatio...",
       "domains": [
         "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "RMIT-Backed Lubdub Begins Clinical Trial of Wearable Heart Monitor",
-      "date": "2026-11-30",
-      "url": "https://hlth.com/insights/news/rmit-backed-lubdub-begins-clinical-trial-of-wearable-heart-monitor",
-      "summary": "Australian startup Lubdub has launched a clinical trial of a lightweight, waterproof and gel-free wearable heart monitor originally developed at RMIT Univers...",
-      "domains": [
-        "Remote Monitoring"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "UNSW Partners With ANDHealth to Accelerate Digital Health Innovation and Commercialization",
-      "date": "2026-11-30",
-      "url": "https://hlth.com/insights/news/unsw-partners-with-andhealth-to-accelerate-digital-health-innovation-and-commercialization",
-      "summary": "UNSW Sydney has partnered with ANDHealth, Australia's national digital health commercialization organization, to help researchers transform healthcare innova...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Ant Group Launches Open-Weight Medical AI Models and Expands Digital Health Services",
-      "date": "2026-11-30",
-      "url": "https://hlth.com/insights/news/ant-group-launches-open-weight-medical-ai-models-and-expands-digital-health-services",
-      "summary": "Ant Group has launched LingSante, a new suite of medical AI models designed to support clinical reasoning, personalized health assessments and digital health...",
-      "domains": [
-        "Clinical Decision Support"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
