@@ -1,12 +1,22 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-08T17:00:30.864101+00:00",
+  "updated_at": "2026-12-09T02:37:45.707540+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
       "date": "2027-03-17",
       "url": "https://hlth.com/events/vive/register/",
       "summary": "Learn about the Register at the 2027 ViVE Event in Nashville, TN occurring March 14-17. Learn more today!",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Is your AI built for the complexity of healthcare?",
+      "date": "2027-01-21",
+      "url": "https://hlth.com/member-events/is-your-ai-built-for-the-complexity-of-healthcare-Atlanta",
+      "summary": "Healthcare’s most complex care happens in the hospital, and it’s where AI has the most to prove. Join health system leaders for an intimate dinner conversati...",
       "domains": [
         "Uncategorized"
       ],
@@ -53,20 +63,10 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Is your AI built for the complexity of healthcare?",
+      "title": "How Payer Intelligence Can Help Shift from Cure to Prevention of Denials",
       "date": "2026-12-09",
-      "url": "https://hlth.com/member-events/is-your-ai-built-for-the-complexity-of-healthcare",
-      "summary": "Healthcare’s most complex care happens in the hospital, and it’s where AI has the most to prove. Join health system leaders for an intimate dinner conversati...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Overheard at HLTH US: what healthcare says once the microphones are off",
-      "date": "2026-12-08",
-      "url": "https://hlth.com/insights/articles/overheard-at-hlth-us-what-healthcare-says-once-the-microphones-are-off",
-      "summary": "HLTH is loud by design. The main stage sets the agenda, and the show floor is where deals start. Some of the most candid conversations of the week happened i...",
+      "url": "https://hlth.com/insights/articles/how-payer-intelligence-can-help-shift-from-cure-to-prevention-of-denials",
+      "summary": "By the time a claim is denied, the case is often weeks or months old and the root cause can be very hard to unravel. A payer policy changed, an authorization...",
       "domains": [
         "Uncategorized"
       ],
