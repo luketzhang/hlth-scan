@@ -1,12 +1,22 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-09T15:31:36.096275+00:00",
+  "updated_at": "2026-12-10T05:57:16.035902+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
       "date": "2027-03-17",
       "url": "https://hlth.com/events/vive/register/",
       "summary": "Learn about the Register at the 2027 ViVE Event in Nashville, TN occurring March 14-17. Learn more today!",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Is your AI built for the complexity of healthcare?",
+      "date": "2027-01-28",
+      "url": "https://hlth.com/member-events/is-your-ai-built-for-the-complexity-of-healthcare-st-louis%20",
+      "summary": "Healthcare’s most complex care happens in the hospital, and it’s where AI has the most to prove. Join health system leaders for an intimate dinner conversati...",
       "domains": [
         "Uncategorized"
       ],
@@ -37,26 +47,6 @@
       "date": "2026-12-11",
       "url": "https://hlth.com/webinars/healthcare-ai-at-an-inflection-point-what-s-next",
       "summary": "What if today's most transformative healthcare AI innovations are just the beginning? As AI evolves from documenting encounters and answering questions to re...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Executive Masterclass - The Great Health Recalibration (2027–2030): What Leaders Must Get Right Next",
-      "date": "2026-12-10",
-      "url": "https://hlth.com/virtual-roundtables/executive-masterclass-4-the-great-health-recalibration-2027-2030-what-leaders-must-get-right-next-2026-12-10",
-      "summary": "The end of 2026 marks a clear inflection point for healthcare. The forces that have dominated the last several years — AI at scale, metabolic medicines, wome...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "The Future of Enterprise Imaging: A New Era of Access and Scale",
-      "date": "2026-12-10",
-      "url": "https://hlth.com/member-events/the-future-of-enterprise-imaging-connecting-people-data-and-care",
-      "summary": "This dinner is brought to you by AGFA Healthcare and AWS. Enterprise Imaging is at an inflection point. Growing volumes of imaging data, increasingly distrib...",
       "domains": [
         "Uncategorized"
       ],
