@@ -1,12 +1,22 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-10T05:57:16.035902+00:00",
+  "updated_at": "2026-12-10T22:11:29.893266+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
       "date": "2027-03-17",
       "url": "https://hlth.com/events/vive/register/",
       "summary": "Learn about the Register at the 2027 ViVE Event in Nashville, TN occurring March 14-17. Learn more today!",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Best Practices in COPD Management: Where Can AI Help, and Where Does the Human Touch Remain Essential?",
+      "date": "2027-02-11",
+      "url": "https://hlth.com/member-events/best-practices-in-copd-management",
+      "summary": "Where can AI make the biggest difference, and which decisions still require clinical expertise and human judgement?This Insider, co-hosted by HLTH and Sanofi...",
       "domains": [
         "Uncategorized"
       ],
@@ -43,22 +53,53 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Healthcare AI at an Inflection Point: What's Next?",
-      "date": "2026-12-11",
-      "url": "https://hlth.com/webinars/healthcare-ai-at-an-inflection-point-what-s-next",
-      "summary": "What if today's most transformative healthcare AI innovations are just the beginning? As AI evolves from documenting encounters and answering questions to re...",
+      "title": "Zelis’ Yusuf Qasim on Simplifying Healthcare Payments Through Better Data Sharing",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/insights/podcasts/zelis-yusuf-qasim-on-simplifying-healthcare-payments-through-better-data-sharing",
+      "summary": "The healthcare financial system will improve when we stop just digitizing it and start making it simpler.In this episode, Yusuf Qasim, President of Payments ...",
       "domains": [
         "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Turning Patient Engagement into Brand, Business and Patient Outcomes",
-      "date": "2026-12-09",
-      "url": "https://hlth.com/insights/reports/turning-patient-engagement-into-brand-business-and-patient-outcomes",
-      "summary": "HLTH is the leading community for Global Health Innovation, connecting the healthcare ecosystem through global events, inspirational content, and impact-driv...",
+      "title": "Doximity Adds PayerProof Prior Authorization Checks to Its AI Scribe",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/insights/news/doximity-adds-payerproof-prior-authorization-checks-to-its-ai-scribe",
+      "summary": "Doximity, the professional network and clinical software company for physicians, has introduced PayerProof, a new capability inside its ambient artificial in...",
       "domains": [
-        "Patient Access and Engagement"
+        "Clinical Decision Support",
+        "Care Operations and Coordination"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Alloy Health Raises $13M Series B to Expand Midlife Women's Health Care",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/insights/news/alloy-health-raises-13m-series-b-to-expand-midlife-women-s-health-care",
+      "summary": "Alloy Health, a virtual care platform for women in perimenopause, menopause and post-menopause, has secured $13 million in a Series B round. Kairos led the f...",
+      "domains": [
+        "Virtual & Hybrid Care Delivery"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Lundbeck Partners With Converge Bio on AI-Driven Antibody Optimization",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/insights/news/lundbeck-partners-with-converge-bio-on-ai-driven-antibody-optimization",
+      "summary": "Danish biopharmaceutical company H. Lundbeck has agreed a partnership with Converge Bio, a Boston- and Tel Aviv-based generative AI company focused on drug d...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Gilead Sciences to Apply Chai Discovery AI Across Early Research",
+      "date": "2026-12-09",
+      "url": "https://hlth.com/insights/news/gilead-sciences-to-apply-chai-discovery-ai-across-early-research",
+      "summary": "Chai Discovery, a San Francisco company that builds computer-aided design software for molecules, has agreed a partnership with Gilead Sciences. Gilead will ...",
+      "domains": [
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -83,26 +124,6 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Gilead Sciences to Apply Chai Discovery AI Across Early Research",
-      "date": "2026-12-09",
-      "url": "https://hlth.com/insights/news/gilead-sciences-to-apply-chai-discovery-ai-across-early-research",
-      "summary": "Chai Discovery, a San Francisco company that builds computer-aided design software for molecules, has agreed a partnership with Gilead Sciences. Gilead will ...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "La Trobe University Tests AI-Powered Technology to Improve Rural Wound Care",
-      "date": "2026-12-08",
-      "url": "https://hlth.com/insights/news/la-trobe-university-tests-ai-powered-technology-to-improve-rural-wound-care",
-      "summary": "La Trobe University researchers are evaluating an AI-powered wound assessment platform across two rural healthcare services in Victoria, Australia. Early fin...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
       "title": "NHG Polyclinics Tests AI-Powered App to Support Skin Cancer Detection",
       "date": "2026-12-08",
       "url": "https://hlth.com/insights/news/nhg-polyclinics-tests-ai-powered-app-to-support-skin-cancer-detection",
@@ -123,12 +144,12 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
-      "date": "2026-12-07",
-      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
-      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
+      "title": "La Trobe University Tests AI-Powered Technology to Improve Rural Wound Care",
+      "date": "2026-12-08",
+      "url": "https://hlth.com/insights/news/la-trobe-university-tests-ai-powered-technology-to-improve-rural-wound-care",
+      "summary": "La Trobe University researchers are evaluating an AI-powered wound assessment platform across two rural healthcare services in Victoria, Australia. Early fin...",
       "domains": [
-        "Virtual & Hybrid Care Delivery"
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -137,6 +158,16 @@
       "date": "2026-12-07",
       "url": "https://hlth.com/insights/news/flo-health-acquires-elektra-health-to-expand-women-s-telemedicine-services",
       "summary": "Flo Health has acquired Elektra Health, a virtual menopause care provider, marking its expansion from digital reproductive health tracking into telemedicine....",
+      "domains": [
+        "Virtual & Hybrid Care Delivery"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
+      "date": "2026-12-07",
+      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
+      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
       "domains": [
         "Virtual & Hybrid Care Delivery"
       ],
@@ -237,36 +268,6 @@
       "date": "2026-12-02",
       "url": "https://hlth.com/insights/news/chemistry-launches-500m-second-venture-fund-targeting-ai-and-biology",
       "summary": "Venture capital firm Chemistry has announced the launch of its $500 million second fund, targeting early-stage companies across applied intelligence, physica...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Qure.ai Secures Two FDA Clearances to Expand AI-Powered Chest Imaging",
-      "date": "2026-12-01",
-      "url": "https://hlth.com/insights/news/qure-ai-secures-two-fda-clearances-to-expand-ai-powered-chest-imaging",
-      "summary": "Qure.ai has announced FDA 510(k) clearances for two AI-powered imaging solutions, qCT Lung and qCT CAC, designed to support pulmonary nodule assessment and c...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "NIHR Awards £39M to Expand NHS Clinical Trial Capacity Across England",
-      "date": "2026-12-01",
-      "url": "https://hlth.com/insights/news/nihr-awards-39m-to-expand-nhs-clinical-trial-capacity-across-england",
-      "summary": "The National Institute for Health and Care Research (NIHR) has awarded more than £39 million in capital funding to strengthen commercial clinical research ac...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Johnson & Johnson Receives FDA Approval for Atrial Fibrillation Treatment Platform",
-      "date": "2026-12-01",
-      "url": "https://hlth.com/insights/news/johnson-and-johnson-receives-fda-approval-for-atrial-fibrillation-treatment-platform",
-      "summary": "Johnson & Johnson has received FDA approval for its VARIPULSE Pro Platform, expanding its cardiovascular technology portfolio for treating atrial fibrillatio...",
       "domains": [
         "Uncategorized"
       ],
