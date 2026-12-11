@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-10T22:11:29.893266+00:00",
+  "updated_at": "2026-12-11T11:35:24.889288+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -53,10 +53,50 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
+      "title": "Labcorp Integrates Lab Results and Testing Services Into ChatGPT",
+      "date": "2026-12-11",
+      "url": "https://hlth.com/insights/news/labcorp-integrates-lab-results-and-testing-services-into-chatgpt",
+      "summary": "Labcorp has announced a collaboration with OpenAI to integrate laboratory results and diagnostic testing services into ChatGPT Health. The partnership allows...",
+      "domains": [
+        "Clinical Decision Support"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Happy Hearts Launches Nationwide Heart Health Program Through Medicare ACCESS Model",
+      "date": "2026-12-11",
+      "url": "https://hlth.com/insights/news/happy-hearts-launches-nationwide-heart-health-program-through-medicare-access-model",
+      "summary": "Happy Hearts has launched its virtual cardiovascular health service nationwide, offering eligible Original Medicare beneficiaries access at no cost through t...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Stellarus Launches Marketplace to Connect Health Plans With Innovative Care Solutions",
+      "date": "2026-12-11",
+      "url": "https://hlth.com/insights/news/stellarus-launches-marketplace-to-connect-health-plans-with-innovative-care-solutions",
+      "summary": "Stellarus, a healthcare technology company spun out of Blue Shield of California, has launched a marketplace designed to connect health plans with innovative...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
       "title": "Zelis’ Yusuf Qasim on Simplifying Healthcare Payments Through Better Data Sharing",
       "date": "2026-12-10",
       "url": "https://hlth.com/insights/podcasts/zelis-yusuf-qasim-on-simplifying-healthcare-payments-through-better-data-sharing",
       "summary": "The healthcare financial system will improve when we stop just digitizing it and start making it simpler.In this episode, Yusuf Qasim, President of Payments ...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Lundbeck Partners With Converge Bio on AI-Driven Antibody Optimization",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/insights/news/lundbeck-partners-with-converge-bio-on-ai-driven-antibody-optimization",
+      "summary": "Danish biopharmaceutical company H. Lundbeck has agreed a partnership with Converge Bio, a Boston- and Tel Aviv-based generative AI company focused on drug d...",
       "domains": [
         "Uncategorized"
       ],
@@ -84,16 +124,6 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Lundbeck Partners With Converge Bio on AI-Driven Antibody Optimization",
-      "date": "2026-12-10",
-      "url": "https://hlth.com/insights/news/lundbeck-partners-with-converge-bio-on-ai-driven-antibody-optimization",
-      "summary": "Danish biopharmaceutical company H. Lundbeck has agreed a partnership with Converge Bio, a Boston- and Tel Aviv-based generative AI company focused on drug d...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
       "title": "Gilead Sciences to Apply Chai Discovery AI Across Early Research",
       "date": "2026-12-09",
       "url": "https://hlth.com/insights/news/gilead-sciences-to-apply-chai-discovery-ai-across-early-research",
@@ -104,20 +134,20 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "ONC Data Brief: 76% of U.S. Hospitals Engage in All Four Interoperability Domains",
+      "title": "Opmed Raises $30M Series B for Agentic AI in Hospital Operations",
       "date": "2026-12-09",
-      "url": "https://hlth.com/insights/news/onc-data-brief-76-of-u-s-hospitals-engage-in-all-four-interoperability-domains",
-      "summary": "The Office of the National Coordinator for Health IT (ONC) has published Data Brief No. 88, which examines how non-federal acute care hospitals exchange elec...",
+      "url": "https://hlth.com/insights/news/opmed-raises-30m-series-b-for-agentic-ai-in-hospital-operations",
+      "summary": "Opmed, a Boston company that develops an agentic operating platform for hospitals, has raised $30 million in a Series B round led by Viola Growth. Grove Vent...",
       "domains": [
         "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Opmed Raises $30M Series B for Agentic AI in Hospital Operations",
+      "title": "ONC Data Brief: 76% of U.S. Hospitals Engage in All Four Interoperability Domains",
       "date": "2026-12-09",
-      "url": "https://hlth.com/insights/news/opmed-raises-30m-series-b-for-agentic-ai-in-hospital-operations",
-      "summary": "Opmed, a Boston company that develops an agentic operating platform for hospitals, has raised $30 million in a Series B round led by Viola Growth. Grove Vent...",
+      "url": "https://hlth.com/insights/news/onc-data-brief-76-of-u-s-hospitals-engage-in-all-four-interoperability-domains",
+      "summary": "The Office of the National Coordinator for Health IT (ONC) has published Data Brief No. 88, which examines how non-federal acute care hospitals exchange elec...",
       "domains": [
         "Care Operations and Coordination"
       ],
@@ -240,36 +270,6 @@
       "summary": "Legion Health, a virtual psychiatric care provider, has secured $17 million in Series A financing led by Nava Ventures. Y Combinator, Alumni Ventures and exi...",
       "domains": [
         "Behavioral Health & Digital Therapeutics"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
-      "date": "2026-12-02",
-      "url": "https://hlth.com/insights/news/ge-healthcare-and-deephealth-expand-ai-collaboration-across-x-ray-and-ultrasound-imaging",
-      "summary": "GE HealthCare has announced plans to expand its strategic collaboration with DeepHealth, a subsidiary of RadNet, to explore on-device AI capabilities for X-r...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Carrot Launches Evidence-Graded AI Agent for Pregnancy and Postpartum Care",
-      "date": "2026-12-02",
-      "url": "https://hlth.com/insights/news/carrot-launches-evidence-graded-ai-agent-for-pregnancy-and-postpartum-care",
-      "summary": "Carrot, a fertility and family care platform, has launched Good Answers, a conversational AI agent designed to provide evidence-based guidance on women’s hea...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Chemistry Launches $500M Second Venture Fund Targeting AI and Biology",
-      "date": "2026-12-02",
-      "url": "https://hlth.com/insights/news/chemistry-launches-500m-second-venture-fund-targeting-ai-and-biology",
-      "summary": "Venture capital firm Chemistry has announced the launch of its $500 million second fund, targeting early-stage companies across applied intelligence, physica...",
-      "domains": [
-        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
