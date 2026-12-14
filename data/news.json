@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-13T08:35:04.767920+00:00",
+  "updated_at": "2026-12-14T00:09:46.847734+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -43,12 +43,12 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Cyber and Data Breach Response for Healthcare and Life Sciences Organizations",
-      "date": "2026-12-14",
-      "url": "https://hlth.com/webinars/cyber-and-data-breach-response-for-healthcare-and-life-sciences-organizations",
-      "summary": "Healthcare and life sciences organizations remain frequent targets of cyberattacks, and data breaches now routinely lead to regulatory investigations and cla...",
+      "title": "The Prove-It Era of Healthtech",
+      "date": "2026-12-11",
+      "url": "https://hlth.com/insights/articles/the-prove-it-era-of-healthtech",
+      "summary": "Healthtech is everywhere. It spans the infrastructure, software and technology layers that power the healthcare industry, from healthcare IT, revenue cycle m...",
       "domains": [
-        "Uncategorized"
+        "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -77,16 +77,6 @@
       "date": "2026-12-11",
       "url": "https://hlth.com/insights/news/stellarus-launches-marketplace-to-connect-health-plans-with-innovative-care-solutions",
       "summary": "Stellarus, a healthcare technology company spun out of Blue Shield of California, has launched a marketplace designed to connect health plans with innovative...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Zelis’ Yusuf Qasim on Simplifying Healthcare Payments Through Better Data Sharing",
-      "date": "2026-12-10",
-      "url": "https://hlth.com/insights/podcasts/zelis-yusuf-qasim-on-simplifying-healthcare-payments-through-better-data-sharing",
-      "summary": "The healthcare financial system will improve when we stop just digitizing it and start making it simpler.In this episode, Yusuf Qasim, President of Payments ...",
       "domains": [
         "Uncategorized"
       ],
