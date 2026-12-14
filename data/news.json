@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-14T00:09:46.847734+00:00",
+  "updated_at": "2026-12-14T14:02:43.027168+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -43,32 +43,43 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
+      "title": "Ascertain Secures $24M to Expand Its Agentic AI Platform",
+      "date": "2026-12-14",
+      "url": "https://hlth.com/insights/news/ascertain-secures-24m-to-expand-its-agentic-ai-platform",
+      "summary": "Ascertain has raised $24 million in financing to expand its AI-powered healthcare automation platform, with investment from Deerfield Management, Alive VC an...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Zoomlogi Emerges From Stealth With $28M to Advance AI-Powered Critical Shipment Logistics",
+      "date": "2026-12-14",
+      "url": "https://hlth.com/insights/news/zoomlogi-emerges-from-stealth-with-28m-to-advance-ai-powered-critical-shipment-logistics",
+      "summary": "Zoomlogi, a San Francisco-based healthcare logistics technology company, has emerged from stealth with $28 million in combined seed and Series A funding. Fla...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Rula Health Launches Mobile App to Extend Mental Health Support Between Therapy Sessions",
+      "date": "2026-12-14",
+      "url": "https://hlth.com/insights/news/rula-health-launches-mobile-app-to-extend-mental-health-support-between-therapy-sessions",
+      "summary": "Rula Health has introduced a mobile application designed to help patients remain engaged with their mental healthcare outside scheduled appointments. The pla...",
+      "domains": [
+        "Behavioral Health & Digital Therapeutics",
+        "Patient Access and Engagement"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
       "title": "The Prove-It Era of Healthtech",
       "date": "2026-12-11",
       "url": "https://hlth.com/insights/articles/the-prove-it-era-of-healthtech",
       "summary": "Healthtech is everywhere. It spans the infrastructure, software and technology layers that power the healthcare industry, from healthcare IT, revenue cycle m...",
       "domains": [
         "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Labcorp Integrates Lab Results and Testing Services Into ChatGPT",
-      "date": "2026-12-11",
-      "url": "https://hlth.com/insights/news/labcorp-integrates-lab-results-and-testing-services-into-chatgpt",
-      "summary": "Labcorp has announced a collaboration with OpenAI to integrate laboratory results and diagnostic testing services into ChatGPT Health. The partnership allows...",
-      "domains": [
-        "Clinical Decision Support"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Happy Hearts Launches Nationwide Heart Health Program Through Medicare ACCESS Model",
-      "date": "2026-12-11",
-      "url": "https://hlth.com/insights/news/happy-hearts-launches-nationwide-heart-health-program-through-medicare-access-model",
-      "summary": "Happy Hearts has launched its virtual cardiovascular health service nationwide, offering eligible Original Medicare beneficiaries access at no cost through t...",
-      "domains": [
-        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -83,12 +94,22 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Lundbeck Partners With Converge Bio on AI-Driven Antibody Optimization",
-      "date": "2026-12-10",
-      "url": "https://hlth.com/insights/news/lundbeck-partners-with-converge-bio-on-ai-driven-antibody-optimization",
-      "summary": "Danish biopharmaceutical company H. Lundbeck has agreed a partnership with Converge Bio, a Boston- and Tel Aviv-based generative AI company focused on drug d...",
+      "title": "Happy Hearts Launches Nationwide Heart Health Program Through Medicare ACCESS Model",
+      "date": "2026-12-11",
+      "url": "https://hlth.com/insights/news/happy-hearts-launches-nationwide-heart-health-program-through-medicare-access-model",
+      "summary": "Happy Hearts has launched its virtual cardiovascular health service nationwide, offering eligible Original Medicare beneficiaries access at no cost through t...",
       "domains": [
         "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Labcorp Integrates Lab Results and Testing Services Into ChatGPT",
+      "date": "2026-12-11",
+      "url": "https://hlth.com/insights/news/labcorp-integrates-lab-results-and-testing-services-into-chatgpt",
+      "summary": "Labcorp has announced a collaboration with OpenAI to integrate laboratory results and diagnostic testing services into ChatGPT Health. The partnership allows...",
+      "domains": [
+        "Clinical Decision Support"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -114,6 +135,16 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
+      "title": "Lundbeck Partners With Converge Bio on AI-Driven Antibody Optimization",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/insights/news/lundbeck-partners-with-converge-bio-on-ai-driven-antibody-optimization",
+      "summary": "Danish biopharmaceutical company H. Lundbeck has agreed a partnership with Converge Bio, a Boston- and Tel Aviv-based generative AI company focused on drug d...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
       "title": "Gilead Sciences to Apply Chai Discovery AI Across Early Research",
       "date": "2026-12-09",
       "url": "https://hlth.com/insights/news/gilead-sciences-to-apply-chai-discovery-ai-across-early-research",
@@ -124,20 +155,20 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Opmed Raises $30M Series B for Agentic AI in Hospital Operations",
+      "title": "ONC Data Brief: 76% of U.S. Hospitals Engage in All Four Interoperability Domains",
       "date": "2026-12-09",
-      "url": "https://hlth.com/insights/news/opmed-raises-30m-series-b-for-agentic-ai-in-hospital-operations",
-      "summary": "Opmed, a Boston company that develops an agentic operating platform for hospitals, has raised $30 million in a Series B round led by Viola Growth. Grove Vent...",
+      "url": "https://hlth.com/insights/news/onc-data-brief-76-of-u-s-hospitals-engage-in-all-four-interoperability-domains",
+      "summary": "The Office of the National Coordinator for Health IT (ONC) has published Data Brief No. 88, which examines how non-federal acute care hospitals exchange elec...",
       "domains": [
         "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "ONC Data Brief: 76% of U.S. Hospitals Engage in All Four Interoperability Domains",
+      "title": "Opmed Raises $30M Series B for Agentic AI in Hospital Operations",
       "date": "2026-12-09",
-      "url": "https://hlth.com/insights/news/onc-data-brief-76-of-u-s-hospitals-engage-in-all-four-interoperability-domains",
-      "summary": "The Office of the National Coordinator for Health IT (ONC) has published Data Brief No. 88, which examines how non-federal acute care hospitals exchange elec...",
+      "url": "https://hlth.com/insights/news/opmed-raises-30m-series-b-for-agentic-ai-in-hospital-operations",
+      "summary": "Opmed, a Boston company that develops an agentic operating platform for hospitals, has raised $30 million in a Series B round led by Viola Growth. Grove Vent...",
       "domains": [
         "Care Operations and Coordination"
       ],
@@ -230,36 +261,6 @@
       "summary": "BioIntelliSense has obtained 510(k) clearance from the U.S. Food and Drug Administration (FDA) for the BioButton Pro System, a wearable designed for continuo...",
       "domains": [
         "Remote Monitoring"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Gilead Expands Genesis Molecular AI Pact With Up to $1.3B in Milestones",
-      "date": "2026-12-03",
-      "url": "https://hlth.com/insights/news/gilead-expands-genesis-molecular-ai-pact-with-up-to-1-3b-in-milestones",
-      "summary": "Gilead Sciences and Genesis Molecular AI have agreed to broaden a drug discovery partnership that began in September 2024, adding two targets and bringing th...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "DEA Finalizes Telehealth Rule for Prescribing Controlled Substances",
-      "date": "2026-12-03",
-      "url": "https://hlth.com/insights/news/dea-finalizes-telehealth-rule-for-prescribing-controlled-substances",
-      "summary": "The U.S. Drug Enforcement Administration (DEA) has issued its final rule on telemedicine prescribing of controlled substances, creating a permanent route for...",
-      "domains": [
-        "Virtual & Hybrid Care Delivery"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Legion Health Raises $17M for AI-Assisted Psychiatric Prescription Renewals",
-      "date": "2026-12-03",
-      "url": "https://hlth.com/insights/news/legion-health-raises-17m-for-ai-assisted-psychiatric-prescription-renewals",
-      "summary": "Legion Health, a virtual psychiatric care provider, has secured $17 million in Series A financing led by Nava Ventures. Y Combinator, Alumni Ventures and exi...",
-      "domains": [
-        "Behavioral Health & Digital Therapeutics"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
