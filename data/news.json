@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-14T14:02:43.027168+00:00",
+  "updated_at": "2026-12-15T11:26:57.766897+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -43,20 +43,40 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Ascertain Secures $24M to Expand Its Agentic AI Platform",
-      "date": "2026-12-14",
-      "url": "https://hlth.com/insights/news/ascertain-secures-24m-to-expand-its-agentic-ai-platform",
-      "summary": "Ascertain has raised $24 million in financing to expand its AI-powered healthcare automation platform, with investment from Deerfield Management, Alive VC an...",
+      "title": "TikTok’s Fertility Hacks Are Failing Us – Here’s What Actually Changes the Biological Clock",
+      "date": "2026-12-15",
+      "url": "https://hlth.com/insights/articles/tiktok-s-fertility-hacks-are-failing-us-here-s-what-actually-changes-the-biological-clock",
+      "summary": "Keeping time on the biological clock isn’t an exact science. For decades, women have viewed 35 as a reproductive expiration date — some women telling me that...",
       "domains": [
         "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Zoomlogi Emerges From Stealth With $28M to Advance AI-Powered Critical Shipment Logistics",
-      "date": "2026-12-14",
-      "url": "https://hlth.com/insights/news/zoomlogi-emerges-from-stealth-with-28m-to-advance-ai-powered-critical-shipment-logistics",
-      "summary": "Zoomlogi, a San Francisco-based healthcare logistics technology company, has emerged from stealth with $28 million in combined seed and Series A funding. Fla...",
+      "title": "Current Health Raises $17M to Scale Home Delivery of Advanced Therapies",
+      "date": "2026-12-15",
+      "url": "https://hlth.com/insights/news/current-health-raises-17m-to-scale-home-delivery-of-advanced-therapies",
+      "summary": "Current Health, an AI-enabled remote care company, has raised $17 million in an oversubscribed growth round led by LRVHealth, with participation from FCA Ven...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Chartis Survey Finds Health Systems Betting on Ambulatory Care and AI",
+      "date": "2026-12-15",
+      "url": "https://hlth.com/insights/news/chartis-survey-finds-health-systems-betting-on-ambulatory-care-and-ai",
+      "summary": "Health system executives are preparing significant investments in their physical footprint, care models and artificial intelligence (AI) over the next three ...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Stellarus Launches Marketplace to Connect Health Plans With Innovative Care Solutions",
+      "date": "2026-12-15",
+      "url": "https://hlth.com/insights/news/stellarus-launches-marketplace-to-connect-health-plans-with-innovative-care-solutions",
+      "summary": "Stellarus, a healthcare technology company spun out of Blue Shield of California, has launched a marketplace designed to connect health plans with innovative...",
       "domains": [
         "Uncategorized"
       ],
@@ -74,20 +94,20 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "The Prove-It Era of Healthtech",
-      "date": "2026-12-11",
-      "url": "https://hlth.com/insights/articles/the-prove-it-era-of-healthtech",
-      "summary": "Healthtech is everywhere. It spans the infrastructure, software and technology layers that power the healthcare industry, from healthcare IT, revenue cycle m...",
+      "title": "Ascertain Secures $24M to Expand Its Agentic AI Platform",
+      "date": "2026-12-14",
+      "url": "https://hlth.com/insights/news/ascertain-secures-24m-to-expand-its-agentic-ai-platform",
+      "summary": "Ascertain has raised $24 million in financing to expand its AI-powered healthcare automation platform, with investment from Deerfield Management, Alive VC an...",
       "domains": [
-        "Care Operations and Coordination"
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Stellarus Launches Marketplace to Connect Health Plans With Innovative Care Solutions",
-      "date": "2026-12-11",
-      "url": "https://hlth.com/insights/news/stellarus-launches-marketplace-to-connect-health-plans-with-innovative-care-solutions",
-      "summary": "Stellarus, a healthcare technology company spun out of Blue Shield of California, has launched a marketplace designed to connect health plans with innovative...",
+      "title": "Zoomlogi Emerges From Stealth With $28M to Advance AI-Powered Critical Shipment Logistics",
+      "date": "2026-12-14",
+      "url": "https://hlth.com/insights/news/zoomlogi-emerges-from-stealth-with-28m-to-advance-ai-powered-critical-shipment-logistics",
+      "summary": "Zoomlogi, a San Francisco-based healthcare logistics technology company, has emerged from stealth with $28 million in combined seed and Series A funding. Fla...",
       "domains": [
         "Uncategorized"
       ],
@@ -241,26 +261,6 @@
       "summary": "Antidote Health, a New York-based health insurance company built around artificial intelligence, has raised $200 million through a combination of Series B eq...",
       "domains": [
         "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Zocdoc Brings Real-Time Appointment Booking to Meta’s Muse AI Agent",
-      "date": "2026-12-04",
-      "url": "https://hlth.com/insights/news/zocdoc-brings-real-time-appointment-booking-to-meta-s-muse-ai-agent",
-      "summary": "Zocdoc has announced an integration with Muse, the AI agent from Meta, that allows users to arrange medical appointments through conversation. A person can d...",
-      "domains": [
-        "Patient Access and Engagement"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "BioIntelliSense Gains FDA Clearance for BioButton Pro Wearable",
-      "date": "2026-12-04",
-      "url": "https://hlth.com/insights/news/biointellisense-gains-fda-clearance-for-biobutton-pro-wearable",
-      "summary": "BioIntelliSense has obtained 510(k) clearance from the U.S. Food and Drug Administration (FDA) for the BioButton Pro System, a wearable designed for continuo...",
-      "domains": [
-        "Remote Monitoring"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
