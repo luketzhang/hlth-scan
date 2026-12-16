@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-16T05:10:33.295443+00:00",
+  "updated_at": "2026-12-16T15:58:27.679217+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -63,12 +63,32 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Current Health Raises $17M to Scale Home Delivery of Advanced Therapies",
-      "date": "2026-12-15",
-      "url": "https://hlth.com/insights/news/current-health-raises-17m-to-scale-home-delivery-of-advanced-therapies",
-      "summary": "Current Health, an AI-enabled remote care company, has raised $17 million in an oversubscribed growth round led by LRVHealth, with participation from FCA Ven...",
+      "title": "Elephas Raises $40M to Advance Live-Tissue Cancer Treatment Response Testing",
+      "date": "2026-12-16",
+      "url": "https://hlth.com/insights/news/elephas-raises-40m-to-advance-live-tissue-cancer-treatment-response-testing",
+      "summary": "Elephas Biosciences, a Madison, Wisconsin company working in functional precision medicine, has announced a $40 million financing. Existing investors ARCH Ve...",
       "domains": [
-        "Uncategorized"
+        "Clinical Decision Support"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "CMS Reports Early Results From WISeR AI-Assisted Prior Authorization Pilot",
+      "date": "2026-12-16",
+      "url": "https://hlth.com/insights/news/cms-reports-early-results-from-wiser-ai-assisted-prior-authorization-pilot",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) has published the first six months of data from its Wasteful and Inappropriate Service Reduction (WISeR)...",
+      "domains": [
+        "Care Operations and Coordination"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Abridge Adds Desktop Dictation to Its Ambient AI Platform",
+      "date": "2026-12-16",
+      "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform",
+      "summary": "Abridge has launched a desktop application that brings traditional medical dictation together with its AI-generated clinical notes and an AI-powered clinical...",
+      "domains": [
+        "Clinical Decision Support"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -77,6 +97,16 @@
       "date": "2026-12-15",
       "url": "https://hlth.com/insights/news/chartis-survey-finds-health-systems-betting-on-ambulatory-care-and-ai",
       "summary": "Health system executives are preparing significant investments in their physical footprint, care models and artificial intelligence (AI) over the next three ...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Current Health Raises $17M to Scale Home Delivery of Advanced Therapies",
+      "date": "2026-12-15",
+      "url": "https://hlth.com/insights/news/current-health-raises-17m-to-scale-home-delivery-of-advanced-therapies",
+      "summary": "Current Health, an AI-enabled remote care company, has raised $17 million in an oversubscribed growth round led by LRVHealth, with participation from FCA Ven...",
       "domains": [
         "Uncategorized"
       ],
@@ -241,36 +271,6 @@
       "summary": "Flo Health has acquired Elektra Health, a virtual menopause care provider, marking its expansion from digital reproductive health tracking into telemedicine....",
       "domains": [
         "Virtual & Hybrid Care Delivery"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Fabric Acquires PlushCare to Expand AI-Powered Virtual Primary Care",
-      "date": "2026-12-07",
-      "url": "https://hlth.com/insights/news/fabric-acquires-plushcare-to-expand-ai-powered-virtual-primary-care",
-      "summary": "Fabric has acquired PlushCare, a nationwide virtual primary care provider, combining its AI-enabled healthcare delivery technology with PlushCare's physician...",
-      "domains": [
-        "Virtual & Hybrid Care Delivery"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Humana and Ochsner Health Partner to Pilot Streamlined Prior Authorization",
-      "date": "2026-12-07",
-      "url": "https://hlth.com/insights/news/humana-and-ochsner-health-partner-to-pilot-streamlined-prior-authorization",
-      "summary": "Humana has partnered with Ochsner Health to launch a pilot program designed to simplify prior authorization through greater automation. The initiative will l...",
-      "domains": [
-        "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Antidote Health Raises $200M at $1.2B Valuation for AI-Native Insurance",
-      "date": "2026-12-04",
-      "url": "https://hlth.com/insights/news/antidote-health-raises-200m-at-1-2b-valuation-for-ai-native-insurance",
-      "summary": "Antidote Health, a New York-based health insurance company built around artificial intelligence, has raised $200 million through a combination of Series B eq...",
-      "domains": [
-        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
