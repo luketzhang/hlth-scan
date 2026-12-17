@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-17T09:48:26.755414+00:00",
+  "updated_at": "2026-12-17T16:17:47.071573+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -53,6 +53,16 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
+      "title": "Healthcare AI’s Next Mile: Not Just Any Human In the Loop",
+      "date": "2026-12-17",
+      "url": "https://hlth.com/insights/articles/healthcare-ai-s-next-mile-not-just-any-human-in-the-loop",
+      "summary": "The Next Test for Healthcare AI is Accountability Healthcare is ripe for innovation, and leaders across the ecosystem jumped on the potential AI showed to al...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
       "title": "FDA Approves Grail's Galleri as First Multi-Cancer Blood Screening Test",
       "date": "2026-12-17",
       "url": "https://hlth.com/insights/news/fda-approves-grail-s-galleri-as-first-multi-cancer-blood-screening-test",
@@ -77,16 +87,6 @@
       "date": "2026-12-17",
       "url": "https://hlth.com/insights/news/superdial-raises-38-5m-to-scale-ai-platform-for-revenue-cycle-teams",
       "summary": "SuperDial, a San Francisco company that builds artificial intelligence (AI) for healthcare revenue cycle teams, has announced a $38.5 million Series B round....",
-      "domains": [
-        "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Connected but Not Integrated: What's Next for Scaled Health-System Interoperability?",
-      "date": "2026-12-16",
-      "url": "https://hlth.com/insights/reports/connected-but-not-integrated-what-s-next-for-scaled-health-system-interoperability",
-      "summary": "HLTH is the leading community for Global Health Innovation, connecting the healthcare ecosystem through global events, inspirational content, and impact-driv...",
       "domains": [
         "Care Operations and Coordination"
       ],
