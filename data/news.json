@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-17T03:09:48.917365+00:00",
+  "updated_at": "2026-12-17T09:48:26.755414+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -53,30 +53,40 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Connected but Not Integrated: What's Next for Scaled Health-System Interoperability?",
-      "date": "2026-12-16",
-      "url": "https://hlth.com/insights/reports/connected-but-not-integrated-what-s-next-for-scaled-health-system-interoperability",
-      "summary": "HLTH is the leading community for Global Health Innovation, connecting the healthcare ecosystem through global events, inspirational content, and impact-driv...",
+      "title": "FDA Approves Grail's Galleri as First Multi-Cancer Blood Screening Test",
+      "date": "2026-12-17",
+      "url": "https://hlth.com/insights/news/fda-approves-grail-s-galleri-as-first-multi-cancer-blood-screening-test",
+      "summary": "The Food and Drug Administration (FDA) has approved Galleri, a prescription blood test from biotechnology company Grail that screens for multiple types of ca...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Elevance Health Launches Deductible-Free Clear Choice Flex Employer Plan",
+      "date": "2026-12-17",
+      "url": "https://hlth.com/insights/news/elevance-health-launches-deductible-free-clear-choice-flex-employer-plan",
+      "summary": "Elevance Health has introduced Clear Choice Flex, a commercial health plan that does away with traditional deductibles and copayments. Instead, employers fun...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "SuperDial Raises $38.5M to Scale AI Platform for Revenue Cycle Teams",
+      "date": "2026-12-17",
+      "url": "https://hlth.com/insights/news/superdial-raises-38-5m-to-scale-ai-platform-for-revenue-cycle-teams",
+      "summary": "SuperDial, a San Francisco company that builds artificial intelligence (AI) for healthcare revenue cycle teams, has announced a $38.5 million Series B round....",
       "domains": [
         "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Elephas Raises $40M to Advance Live-Tissue Cancer Treatment Response Testing",
+      "title": "Connected but Not Integrated: What's Next for Scaled Health-System Interoperability?",
       "date": "2026-12-16",
-      "url": "https://hlth.com/insights/news/elephas-raises-40m-to-advance-live-tissue-cancer-treatment-response-testing",
-      "summary": "Elephas Biosciences, a Madison, Wisconsin company working in functional precision medicine, has announced a $40 million financing. Existing investors ARCH Ve...",
-      "domains": [
-        "Clinical Decision Support"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "CMS Reports Early Results From WISeR AI-Assisted Prior Authorization Pilot",
-      "date": "2026-12-16",
-      "url": "https://hlth.com/insights/news/cms-reports-early-results-from-wiser-ai-assisted-prior-authorization-pilot",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) has published the first six months of data from its Wasteful and Inappropriate Service Reduction (WISeR)...",
+      "url": "https://hlth.com/insights/reports/connected-but-not-integrated-what-s-next-for-scaled-health-system-interoperability",
+      "summary": "HLTH is the leading community for Global Health Innovation, connecting the healthcare ecosystem through global events, inspirational content, and impact-driv...",
       "domains": [
         "Care Operations and Coordination"
       ],
@@ -93,12 +103,22 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Chartis Survey Finds Health Systems Betting on Ambulatory Care and AI",
-      "date": "2026-12-15",
-      "url": "https://hlth.com/insights/news/chartis-survey-finds-health-systems-betting-on-ambulatory-care-and-ai",
-      "summary": "Health system executives are preparing significant investments in their physical footprint, care models and artificial intelligence (AI) over the next three ...",
+      "title": "CMS Reports Early Results From WISeR AI-Assisted Prior Authorization Pilot",
+      "date": "2026-12-16",
+      "url": "https://hlth.com/insights/news/cms-reports-early-results-from-wiser-ai-assisted-prior-authorization-pilot",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) has published the first six months of data from its Wasteful and Inappropriate Service Reduction (WISeR)...",
       "domains": [
-        "Uncategorized"
+        "Care Operations and Coordination"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Elephas Raises $40M to Advance Live-Tissue Cancer Treatment Response Testing",
+      "date": "2026-12-16",
+      "url": "https://hlth.com/insights/news/elephas-raises-40m-to-advance-live-tissue-cancer-treatment-response-testing",
+      "summary": "Elephas Biosciences, a Madison, Wisconsin company working in functional precision medicine, has announced a $40 million financing. Existing investors ARCH Ve...",
+      "domains": [
+        "Clinical Decision Support"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -107,6 +127,16 @@
       "date": "2026-12-15",
       "url": "https://hlth.com/insights/news/current-health-raises-17m-to-scale-home-delivery-of-advanced-therapies",
       "summary": "Current Health, an AI-enabled remote care company, has raised $17 million in an oversubscribed growth round led by LRVHealth, with participation from FCA Ven...",
+      "domains": [
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Chartis Survey Finds Health Systems Betting on Ambulatory Care and AI",
+      "date": "2026-12-15",
+      "url": "https://hlth.com/insights/news/chartis-survey-finds-health-systems-betting-on-ambulatory-care-and-ai",
+      "summary": "Health system executives are preparing significant investments in their physical footprint, care models and artificial intelligence (AI) over the next three ...",
       "domains": [
         "Uncategorized"
       ],
@@ -241,36 +271,6 @@
       "summary": "Singapore's National Skin Centre (NSC), part of NHG Health, is evaluating a smartphone-based AI application designed to help primary care physicians identify...",
       "domains": [
         "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Talkspace Launches Tee for Enterprise to Expand Clinician-Supervised AI Mental Health Support",
-      "date": "2026-12-08",
-      "url": "https://hlth.com/insights/news/talkspace-launches-tee-for-enterprise-to-expand-clinician-supervised-ai-mental-health-support",
-      "summary": "Talkspace has introduced Tee for Enterprise, expanding its AI-powered mental health guide to employers, employee assistance programs, government agencies and...",
-      "domains": [
-        "Behavioral Health & Digital Therapeutics"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "La Trobe University Tests AI-Powered Technology to Improve Rural Wound Care",
-      "date": "2026-12-08",
-      "url": "https://hlth.com/insights/news/la-trobe-university-tests-ai-powered-technology-to-improve-rural-wound-care",
-      "summary": "La Trobe University researchers are evaluating an AI-powered wound assessment platform across two rural healthcare services in Victoria, Australia. Early fin...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Flo Health Acquires Elektra Health to Expand Women's Telemedicine Services",
-      "date": "2026-12-07",
-      "url": "https://hlth.com/insights/news/flo-health-acquires-elektra-health-to-expand-women-s-telemedicine-services",
-      "summary": "Flo Health has acquired Elektra Health, a virtual menopause care provider, marking its expansion from digital reproductive health tracking into telemedicine....",
-      "domains": [
-        "Virtual & Hybrid Care Delivery"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     }
