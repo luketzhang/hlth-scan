@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-18T03:59:00.370857+00:00",
+  "updated_at": "2026-12-18T10:27:26.389315+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -63,22 +63,32 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "FDA Approves Grail's Galleri as First Multi-Cancer Blood Screening Test",
-      "date": "2026-12-17",
-      "url": "https://hlth.com/insights/news/fda-approves-grail-s-galleri-as-first-multi-cancer-blood-screening-test",
-      "summary": "The Food and Drug Administration (FDA) has approved Galleri, a prescription blood test from biotechnology company Grail that screens for multiple types of ca...",
+      "title": "Apple Redesigns Health App With AI-Powered Insights, Longevity Tracking and Integrated Lab Testing",
+      "date": "2026-12-18",
+      "url": "https://hlth.com/insights/news/apple-redesigns-health-app-with-ai-powered-insights-longevity-tracking-and-integrated-lab-testing",
+      "summary": "Apple has introduced a redesigned Health app alongside new Fitness+ capabilities in iOS 27.3 and iPadOS 27.3, combining personalized health insights, prevent...",
       "domains": [
         "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Elevance Health Launches Deductible-Free Clear Choice Flex Employer Plan",
-      "date": "2026-12-17",
-      "url": "https://hlth.com/insights/news/elevance-health-launches-deductible-free-clear-choice-flex-employer-plan",
-      "summary": "Elevance Health has introduced Clear Choice Flex, a commercial health plan that does away with traditional deductibles and copayments. Instead, employers fun...",
+      "title": "Tufts Medicine and GE HealthCare Announce 10-Year Alliance to Modernize Healthcare Technology",
+      "date": "2026-12-18",
+      "url": "https://hlth.com/insights/news/tufts-medicine-and-ge-healthcare-announce-10-year-alliance-to-modernize-healthcare-technology",
+      "summary": "Tufts Medicine and GE HealthCare have announced a 10-year strategic Care Alliance to expand access to advanced medical technologies, improve patient access a...",
       "domains": [
-        "Uncategorized"
+        "Patient Access and Engagement"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Ellipsis Health Secures $70M to Expand AI-Powered Care Management Platform",
+      "date": "2026-12-18",
+      "url": "https://hlth.com/insights/news/ellipsis-health-secures-70m-to-expand-ai-powered-care-management-platform",
+      "summary": "Ellipsis Health has raised $70 million in Series B funding to expand its AI-powered care management technology. The financing round was co-led by CVS Health ...",
+      "domains": [
+        "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -93,12 +103,22 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "Abridge Adds Desktop Dictation to Its Ambient AI Platform",
-      "date": "2026-12-16",
-      "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform",
-      "summary": "Abridge has launched a desktop application that brings traditional medical dictation together with its AI-generated clinical notes and an AI-powered clinical...",
+      "title": "Elevance Health Launches Deductible-Free Clear Choice Flex Employer Plan",
+      "date": "2026-12-17",
+      "url": "https://hlth.com/insights/news/elevance-health-launches-deductible-free-clear-choice-flex-employer-plan",
+      "summary": "Elevance Health has introduced Clear Choice Flex, a commercial health plan that does away with traditional deductibles and copayments. Instead, employers fun...",
       "domains": [
-        "Clinical Decision Support"
+        "Uncategorized"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "FDA Approves Grail's Galleri as First Multi-Cancer Blood Screening Test",
+      "date": "2026-12-17",
+      "url": "https://hlth.com/insights/news/fda-approves-grail-s-galleri-as-first-multi-cancer-blood-screening-test",
+      "summary": "The Food and Drug Administration (FDA) has approved Galleri, a prescription blood test from biotechnology company Grail that screens for multiple types of ca...",
+      "domains": [
+        "Uncategorized"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
@@ -117,6 +137,16 @@
       "date": "2026-12-16",
       "url": "https://hlth.com/insights/news/elephas-raises-40m-to-advance-live-tissue-cancer-treatment-response-testing",
       "summary": "Elephas Biosciences, a Madison, Wisconsin company working in functional precision medicine, has announced a $40 million financing. Existing investors ARCH Ve...",
+      "domains": [
+        "Clinical Decision Support"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Abridge Adds Desktop Dictation to Its Ambient AI Platform",
+      "date": "2026-12-16",
+      "url": "https://hlth.com/insights/news/abridge-adds-desktop-dictation-to-its-ambient-ai-platform",
+      "summary": "Abridge has launched a desktop application that brings traditional medical dictation together with its AI-generated clinical notes and an AI-powered clinical...",
       "domains": [
         "Clinical Decision Support"
       ],
@@ -239,36 +269,6 @@
       "date": "2026-12-09",
       "url": "https://hlth.com/insights/news/gilead-sciences-to-apply-chai-discovery-ai-across-early-research",
       "summary": "Chai Discovery, a San Francisco company that builds computer-aided design software for molecules, has agreed a partnership with Gilead Sciences. Gilead will ...",
-      "domains": [
-        "Uncategorized"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "ONC Data Brief: 76% of U.S. Hospitals Engage in All Four Interoperability Domains",
-      "date": "2026-12-09",
-      "url": "https://hlth.com/insights/news/onc-data-brief-76-of-u-s-hospitals-engage-in-all-four-interoperability-domains",
-      "summary": "The Office of the National Coordinator for Health IT (ONC) has published Data Brief No. 88, which examines how non-federal acute care hospitals exchange elec...",
-      "domains": [
-        "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "Opmed Raises $30M Series B for Agentic AI in Hospital Operations",
-      "date": "2026-12-09",
-      "url": "https://hlth.com/insights/news/opmed-raises-30m-series-b-for-agentic-ai-in-hospital-operations",
-      "summary": "Opmed, a Boston company that develops an agentic operating platform for hospitals, has raised $30 million in a Series B round led by Viola Growth. Grove Vent...",
-      "domains": [
-        "Care Operations and Coordination"
-      ],
-      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
-    },
-    {
-      "title": "NHG Polyclinics Tests AI-Powered App to Support Skin Cancer Detection",
-      "date": "2026-12-08",
-      "url": "https://hlth.com/insights/news/nhg-polyclinics-tests-ai-powered-app-to-support-skin-cancer-detection",
-      "summary": "Singapore's National Skin Centre (NSC), part of NHG Health, is evaluating a smartphone-based AI application designed to help primary care physicians identify...",
       "domains": [
         "Uncategorized"
       ],
