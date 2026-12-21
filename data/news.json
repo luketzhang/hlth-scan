@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-21T06:02:00.911184+00:00",
+  "updated_at": "2026-12-21T15:17:42.151154+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -53,10 +53,10 @@
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
     {
-      "title": "AI has entered the exam room. Now what?",
-      "date": "2026-12-18",
-      "url": "https://hlth.com/insights/articles/ai-has-entered-the-exam-room-now-what",
-      "summary": "A new voice has joined the exam room. Alongside the patient, the doctor, and the caregiver, artificial intelligence (AI) is increasingly playing a part of ho...",
+      "title": "The Pulse: Healthcare Now Has a Playbook for AI-Speed Cyberattacks",
+      "date": "2026-12-21",
+      "url": "https://hlth.com/insights/articles/the-pulse-healthcare-now-has-a-playbook-for-ai-speed-cyberattacks",
+      "summary": "AI can now execute a cyberattack in milliseconds. New playbooks tell health systems how to prevent, prepare for, and respond. Last week, the Coalition for He...",
       "domains": [
         "Uncategorized"
       ],
