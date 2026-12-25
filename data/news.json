@@ -1,6 +1,6 @@
 {
   "source": "https://hlth.com/insights/news",
-  "updated_at": "2026-12-25T01:34:10.970331+00:00",
+  "updated_at": "2026-12-25T08:07:32.473495+00:00",
   "articles": [
     {
       "title": "Register | ViVE Event 2027 | Nashville, TN",
@@ -230,6 +230,17 @@
       "summary": "Labcorp has announced a collaboration with OpenAI to integrate laboratory results and diagnostic testing services into ChatGPT Health. The partnership allows...",
       "domains": [
         "Clinical Decision Support"
+      ],
+      "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
+    },
+    {
+      "title": "Doximity Adds PayerProof Prior Authorization Checks to Its AI Scribe",
+      "date": "2026-12-10",
+      "url": "https://hlth.com/insights/news/doximity-adds-payerproof-prior-authorization-checks-to-its-ai-scribe",
+      "summary": "Doximity, the professional network and clinical software company for physicians, has introduced PayerProof, a new capability inside its ambient artificial in...",
+      "domains": [
+        "Clinical Decision Support",
+        "Care Operations and Coordination"
       ],
       "why_it_matters": "This development may affect healthcare technology adoption, care delivery, or industry strategy. Review the source for specifics."
     },
